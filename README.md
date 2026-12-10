@@ -2,8 +2,6 @@
 
 A local workspace for turning web research into thoughtful, individual email drafts. Start with a source page, review the extracted contacts, personalize the message, and export unsent drafts for your mail client.
 
-![The research and draft workspace](docs/workspace.png)
-
 ## Run in one command
 
 Requires Python 3.10 or newer. The application has **no third-party runtime dependencies**.
